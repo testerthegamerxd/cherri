@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width">
-    <link rel="icon" type="image/svg+xml" href="/assets/fav.png">
-    <title>cherri</title>
+    <link rel="icon" type="image/webp" href="/Tpot_renders0004.webp">
+    <title>Fanny</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="/uv/uv.bundle.js"></script>
     <script src="/uv/uv.config.js"></script>
@@ -37,7 +37,7 @@
             window.location.replace('/start.html');
         }
     </script>
-    <meta name="title" content="Cherri">
+    <meta name="title" content="Fanny">
     <meta name="description"
         content="A state of the art unblocked games website. Clean, customizable, and now in pink!">
     <meta name="keywords"
@@ -48,7 +48,7 @@
     <meta property="twitter:image" content="https://cherri.x8r.dev/assets/img/cover.png">
     <meta name="language" content="English">
     <meta name="revisit-after" content="2 days">
-    <meta name="author" content="x8r and Cherri Team">
+    <meta name="author" content="Fanny Team">
     <script defer src="https://cloud.umami.is/script.js"
         data-website-id="aa852720-724b-4441-be4c-6db9ef160eb9"></script>
     <link rel="stylesheet" href="/assets/css/font.css">
@@ -67,8 +67,9 @@
                 <a onclick="navTo('home?launch=1')" style="margin-top: 7.5px; margin-left: 10px;" href="#"
                     data-page="home">
                     <div class="hcontainer">
-                        <img src="/assets/img/fav.png" style="height: 24px; margin-top: -1px; margin-right: -0px;"
-                            alt="">
+                                <img src="/Tpot_renders0004.webp"
+                                    style="height: 24px; width: 24px; object-fit: contain; margin-top: -1px;"
+                                    alt="Fanny logo">
                     </div>
                 </a>
             </li>
@@ -131,7 +132,7 @@
             <!--
             <li class="divider"></li>
             <li style="width: 85px">
-                <a onclick="navTo('gmbl'); showToast('warning', 'Cherri in NO WAY encourages gambling, betting, or any actions of the kind. This is just a joke.', 'fas fa-exclamation-triangle')"
+                <a onclick="navTo('gmbl'); showToast('warning', 'Fanny in NO WAY encourages gambling, betting, or any actions of the kind. This is just a joke.', 'fas fa-exclamation-triangle')"
                     href="#" data-page="gmbl">
                     <i class="far fa-slot-machine"
                         style="font-size: 17px; transform: translateY(40%); left: 10px;"></i><span
@@ -142,8 +143,13 @@
         </ul>
     </nav>
     <div id="homeContent">
-        <h1 class="text-7xl font-medium home-gradient">
-            cherri</h1>
+        <h1 class="text-7xl font-medium home-gradient"
+            style="display:flex; align-items:center; justify-content:center; gap:12px;">
+            <img src="/Tpot_renders0004.webp"
+                style="height:64px; width:64px; object-fit:contain;"
+                alt="Fanny logo">
+            Fanny
+        </h1>
         <p id="splash" class="text-medium font-light text-white/50">
             wsp
         </p>
@@ -476,7 +482,7 @@
                 </div>
             </div>
 
-            <p class="version-tag">cherri <a href="https://github.com/x8rr/cherri/releases/latest"
+            <p class="version-tag">Fanny <a href="https://github.com/x8rr/cherri/releases/latest"
                     target="_blank">stable v1.1.1</a></p>
         </div>
     </div>
@@ -1085,10 +1091,10 @@
 
         window.addEventListener("DOMContentLoaded", () => {
             if (savedVer === null || !savedVer) {
-                showToast("success", "Welcome to Cherri!", "fas fa-hand-wave")
+                showToast("success", "Welcome to Fanny!", "fas fa-hand-wave")
                 localStorage.setItem("cherri_siteVersion", siteVersion)
             } else if (savedVer !== siteVersion) {
-                showToast("success", "Cherri was updated! Check settings for more info.", "fas fa-check-circle")
+                showToast("success", "Fanny was updated! Check settings for more info.", "fas fa-check-circle")
                 localStorage.setItem("cherri_siteVersion", siteVersion)
             }
         })

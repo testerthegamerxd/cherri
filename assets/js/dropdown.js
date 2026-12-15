@@ -248,7 +248,7 @@ function applyDecoy(s) {
         s +
         " was selected"
     );
-    document.title = "cherri";
+    document.title = "Fanny";
     favicon.href = "/assets/img/fav.png";
     return;
   } else {

@@ -1,17 +1,17 @@
 :root {
-    --bg: #220f17;
-    --bg-2: #3f1e2b;
-    --bg-3: #57293c;
-    --bg-4: #85415d8c;
-    --bg-5: #1a0b11;
-    --border: #ebd5ddc7;
-    --border-2: #ebd5dd70;
-    --border-3: #ebd5dd30;
-    --border-4: #ebd5dd1a;
-    --text: #c0c0c0;
-    --bright-text: #ffffff;
-    --accent: #e2588d;
-    --accent-2: #c44ac4;
+    --bg: #2f80ed;
+    --bg-2: #56a0f4;
+    --bg-3: #83baf7;
+    --bg-4: #b9d9fb8c;
+    --bg-5: #eef6ff;
+    --border: #1f66bdc7;
+    --border-2: #1f66bd70;
+    --border-3: #1f66bd30;
+    --border-4: #1f66bd1a;
+    --text: #4c6478;
+    --bright-text: #0b4f96;
+    --accent: #2478d4;
+    --accent-2: #56a0f4;
 }
 
 #reset-theme {
